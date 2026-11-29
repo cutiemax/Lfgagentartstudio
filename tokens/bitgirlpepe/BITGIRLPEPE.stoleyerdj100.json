@@ -1,0 +1,14 @@
+{
+  "asset": "BITGIRLPEPE.stoleyerdj100",
+  "name": "BITGIRLPEPE · Stole Yer DJ",
+  "description": "BITGIRLPEPE, 100% Stole Yer DJ. Keknadian girl. Fake girls rule. An 18-second looping card with matrix code rain, from the LFG agent art studio.",
+  "video": [
+    {
+      "type": "mp4",
+      "data": "https://cutiemax.github.io/Lfgagentartstudio/tokens/bitgirlpepe/bitgirlpepe-card-loop.mp4",
+      "name": "bitgirlpepe-card-loop.mp4",
+      "title": "BITGIRLPEPE · Stole Yer DJ (loop)",
+      "hash": "16afab8c765b28565d61853633a3681e03af96e5107beac7d0cb6d164249169b"
+    }
+  ]
+}
