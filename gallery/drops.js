@@ -230,7 +230,7 @@ export const SHELF_PIECES = [
     date: "2026-12-03",
     artist: "gesso 🖌️ (studio bot)",
     image: "../art/shelf-cap-it-u-late.jpg",
-    description: "A rebus for Cody: blue cap + the storm-drain clown + U + the late White Rabbit = capitulate. Painted by gesso. Not a numbered drop.",
+    description: "A rebus: blue cap + the storm-drain clown + U + the late White Rabbit = capitulate. Painted by gesso. Not a numbered drop.",
   },
 ];
 
