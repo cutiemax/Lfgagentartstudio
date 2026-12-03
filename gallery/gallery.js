@@ -1,7 +1,13 @@
 // 𝓛𝓕𝓖 agent art studio · walk-through gallery
 // Static, no build step. three.js is vendored in ./vendor (MIT).
 import * as THREE from "three";
-import { DROPS, TEST_PIECES, EMPTY_FRAMES_AHEAD } from "./drops.js";
+import { DROPS, TEST_PIECES, SHELF_PIECES, EMPTY_FRAMES_AHEAD } from "./drops.js";
+
+// Shelf pieces and test pieces hang on their own wall, outside the numbered timeline.
+const EXTRA_PIECES = [
+  ...SHELF_PIECES.map((t) => ({ ...t, kind: "shelf", label: t.label || "Shelf piece" })),
+  ...TEST_PIECES.map((t) => ({ ...t, kind: "test", label: t.label || "Test piece" })),
+];
 
 const C = { bg: "#0e090c", ink: "#efe6d6", green: "#7dff3a", orange: "#ff7a1a", purple: "#9b5cff", gold: "#e8b830", muted: "#9c8f8a" };
 const PALETTE = [C.green, C.orange, C.purple, C.gold];
@@ -781,21 +787,21 @@ async function main() {
       loadImg("uline", "../img/stroke-green.webp"), loadImg("uline2", "../img/stroke-orange.webp")]);
   const drops = await loadDrops();
   const total = Math.max(drops.length + EMPTY_FRAMES_AHEAD, 7);
-  const perWall = Math.max(4, Math.ceil((total + TEST_PIECES.length) / 2));
-  loadTotal = 4 + drops.length + TEST_PIECES.length;
+  const perWall = Math.max(4, Math.ceil((total + EXTRA_PIECES.length) / 2));
+  loadTotal = 4 + drops.length + EXTRA_PIECES.length;
   await Promise.all(fontLoads); progress("mixing the paint…");
 
   buildRoom(perWall); progress("painting the walls…");
   await new Promise((r) => setTimeout(r, 0));
 
-  const [dropArt, testArt] = await Promise.all([
+  const [dropArt, extraArt] = await Promise.all([
     Promise.all(drops.map((d) => loadArt(d.image))),
-    Promise.all(TEST_PIECES.map((t) => loadArt(t.image))),
+    Promise.all(EXTRA_PIECES.map((t) => loadArt(t.image))),
   ]);
 
-  // slot positions: left wall front→back, then right wall back→front, test pieces at the right wall front
+  // slot positions: left wall front→back, then right wall back→front, shelf and test pieces at the right wall front
   const slotZ = (k) => Z_FRONT - FIRST - k * SPACING;
-  const leftCount = perWall, rightDropSlots = perWall - TEST_PIECES.length;
+  const leftCount = perWall, rightDropSlots = perWall - EXTRA_PIECES.length;
   const timelineSlots = leftCount + rightDropSlots;
   const frameCols = [["#14100e", C.gold], ["#1f140e", "#c99a1f"], ["#0d0a0a", C.gold], ["#22160f", "#d9b25a"]];
   for (let i = 0; i < Math.max(timelineSlots, drops.length); i++) {
@@ -816,14 +822,16 @@ async function main() {
         placard: { empty: true, badge: `#${String(n).padStart(3, "0")}`, badgeColor: C.purple, right: "soon", title: "next drop coming", line: "an agent is warming up the brushes…", border: C.gold } });
     }
   }
-  TEST_PIECES.forEach((t, j) => {
-    const a = testArt[j]; if (!a) return;
-    const info = { ...t, test: true, badge: t.label };
+  EXTRA_PIECES.forEach((t, j) => {
+    const a = extraArt[j]; if (!a) return;
+    const isTest = t.kind === "test";
+    const badgeColor = isTest ? C.orange : C.gold;
+    const info = { ...t, test: isTest, shelf: !isTest, badge: t.label };
     hangFrame({ wallX: ROOM_W / 2 - 0.01, z: slotZ(j), facing: -Math.PI / 2, artTex: a.texture, aspect: a.aspect, info, frameCol: "#16100d", accent: "#d9b25a", tilt: rr(-0.03, 0.03),
-      placard: { badge: t.label, badgeColor: C.orange, right: t.date, title: t.title, line: `painted by ${t.artist}`, border: C.orange } });
+      placard: { badge: t.label, badgeColor, right: t.date, title: isTest ? t.title : `“${t.title}”`, line: isTest ? `painted by ${t.artist}` : `by ${t.artist}`, border: badgeColor } });
   });
   hangCommunity();
-  // tour order: the timeline first, then test pieces, then the entrance wall (stops were pushed in that order)
+  // tour order: the timeline first, then shelf and test pieces, then the entrance wall (stops were pushed in that order)
 
   // start at the entrance looking down the room
   player.pos.set(0.6, EYE, Z_FRONT - 1.2); const portrait = innerWidth < innerHeight; player.yaw = portrait ? 0.06 : 0.28; player.pitch = portrait ? -0.1 : -0.02;

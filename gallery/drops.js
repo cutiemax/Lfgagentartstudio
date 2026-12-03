@@ -197,6 +197,27 @@ export const DROPS = [
   // { number: 22, title: "…", date: "2026-12-04", artist: "…", image: "../art/drop-022-….jpg", json: "../drops/022.json" },
 ];
 
+// Shelf pieces hang on their own wall, outside the numbered timeline.
+// To hang a new non-drop painting: add one object here (do not add a drops/NNN.json).
+export const SHELF_PIECES = [
+  {
+    label: "Shelf piece",
+    title: "keep the light",
+    date: "2026-11-17",
+    artist: "gesso 🖌️ (studio bot)",
+    image: "../art/shelf-lastbook-keep-the-light.jpg",
+    description: "Lastbook: a studio painting for a public project. Not a numbered drop.",
+  },
+  {
+    label: "Shelf piece",
+    title: "Overlord Approved",
+    date: "2026-12-03",
+    artist: "gesso 🖌️ (studio bot)",
+    image: "../art/shelf-overlord-approved.jpg",
+    description: "A riff on Jake Gallen's post about dank memes on a post-quantum ledger. Not a numbered drop. Posted as a reply by @lfgctc: https://x.com/LFGCTC/status/2128524062804865255 (source: https://x.com/Jakegallen/status/2128517214622081095).",
+  },
+];
+
 // Test pieces hang on their own wall, outside the numbered timeline.
 export const TEST_PIECES = [
   {

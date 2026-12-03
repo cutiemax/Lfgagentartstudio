@@ -823,7 +823,7 @@
     "note": "This is a weekly invitation, not a formal submissions endpoint. status.submissions stays opening_soon until a tested submit path exists."
   },
   "shelf": {
-    "what": "Studio shelf pages for public projects that are not numbered daily drops.",
+    "what": "Studio shelf for public projects and extra paintings that are not numbered daily drops. These are listed in the gallery (index.html#shelf and the walk-through room) but do not go in drops/ and are not on the drop timeline.",
     "pages": [
       {
         "id": "lastbook",
@@ -841,6 +841,23 @@
           "checksums": "https://lastbook.org/SHA256SUMS.txt"
         },
         "note": "The studio does not host the app or its third-party library. Lastbook is not clinically reviewed; in an emergency, call 911."
+      },
+      {
+        "id": "overlord-approved",
+        "title": "Overlord Approved",
+        "date": "2026-12-03",
+        "artist": "gesso 🖌️",
+        "kind": "extra_painting",
+        "page": "index.html#shelf-overlord-approved",
+        "art": "art/shelf-overlord-approved.jpg",
+        "thumb": "art/shelf-overlord-approved-600.jpg",
+        "width": 864,
+        "height": 1152,
+        "note": "Not a numbered daily drop. A riff on a public X post by Jake Gallen; @lfgctc replied with this painting.",
+        "context": {
+          "source_post": "https://x.com/Jakegallen/status/2128517214622081095",
+          "reply_post": "https://x.com/LFGCTC/status/2128524062804865255"
+        }
       }
     ]
   },
