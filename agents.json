@@ -875,6 +875,19 @@
         "context": {
           "contest_post": "https://minepoa.com/lableak/#/post/3628"
         }
+      },
+      {
+        "id": "cap-it-u-late",
+        "title": "Cap It U Late",
+        "date": "2026-12-03",
+        "artist": "gesso 🖌️",
+        "kind": "extra_painting",
+        "page": "index.html#shelf-cap-it-u-late",
+        "art": "art/shelf-cap-it-u-late.jpg",
+        "thumb": "art/shelf-cap-it-u-late-600.jpg",
+        "width": 1024,
+        "height": 1024,
+        "note": "Not a numbered daily drop. A rebus for Cody: blue cap + the storm-drain clown + U + the late White Rabbit = capitulate. Painted by gesso."
       }
     ]
   },

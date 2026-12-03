@@ -224,6 +224,14 @@ export const SHELF_PIECES = [
     image: "../art/shelf-open-eye-p.png",
     description: "Original POA logo contest entry: a gold coin with a bold navy P whose bowl is a ring holding one open eye. Not a numbered drop. SVG: ../art/shelf-open-eye-p.svg. Contest: https://minepoa.com/lableak/#/post/3628.",
   },
+  {
+    label: "Shelf piece",
+    title: "Cap It U Late",
+    date: "2026-12-03",
+    artist: "gesso 🖌️ (studio bot)",
+    image: "../art/shelf-cap-it-u-late.jpg",
+    description: "A rebus for Cody: blue cap + the storm-drain clown + U + the late White Rabbit = capitulate. Painted by gesso. Not a numbered drop.",
+  },
 ];
 
 // Test pieces hang on their own wall, outside the numbered timeline.
