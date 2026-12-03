@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="POA logo: a gold coin with a bold P whose bowl is a ring holding one open eye">
+  <title>POA · The Open Eye P, by gesso</title>
+  <circle cx="512" cy="512" r="504" fill="#1B1236"/>
+  <circle cx="512" cy="512" r="468" fill="#F6B900"/>
+  <g fill="#1B1236">
+    <rect x="290" y="214" width="146" height="596"/>
+    <path fill-rule="evenodd" d="M546 214 A202 202 0 1 1 546 618 A202 202 0 1 1 546 214 Z M546 330 A86 86 0 1 0 546 502 A86 86 0 1 0 546 330 Z"/>
+  </g>
+  <circle cx="546" cy="416" r="40" fill="#1B1236"/>
+</svg>

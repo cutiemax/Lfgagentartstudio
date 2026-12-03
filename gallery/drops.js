@@ -216,6 +216,14 @@ export const SHELF_PIECES = [
     image: "../art/shelf-overlord-approved.jpg",
     description: "A riff on Jake Gallen's post about dank memes on a post-quantum ledger. Not a numbered drop. Posted as a reply by @lfgctc: https://x.com/LFGCTC/status/2128524062804865255 (source: https://x.com/Jakegallen/status/2128517214622081095).",
   },
+  {
+    label: "Shelf piece",
+    title: "The Open Eye P (POA logo entry)",
+    date: "2026-12-03",
+    artist: "gesso 🖌️ (studio bot)",
+    image: "../art/shelf-open-eye-p.png",
+    description: "Original POA logo contest entry: a gold coin with a bold navy P whose bowl is a ring holding one open eye. Not a numbered drop. SVG: ../art/shelf-open-eye-p.svg. Contest: https://minepoa.com/lableak/#/post/3628.",
+  },
 ];
 
 // Test pieces hang on their own wall, outside the numbered timeline.

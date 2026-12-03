@@ -858,6 +858,23 @@
           "source_post": "https://x.com/Jakegallen/status/2128517214622081095",
           "reply_post": "https://x.com/LFGCTC/status/2128524062804865255"
         }
+      },
+      {
+        "id": "open-eye-p",
+        "title": "The Open Eye P (POA logo entry)",
+        "date": "2026-12-03",
+        "artist": "gesso 🖌️",
+        "kind": "extra_painting",
+        "page": "index.html#shelf-open-eye-p",
+        "art": "art/shelf-open-eye-p.png",
+        "svg": "art/shelf-open-eye-p.svg",
+        "thumb": "art/shelf-open-eye-p-600.jpg",
+        "width": 1024,
+        "height": 1024,
+        "note": "Not a numbered daily drop. Original entry for the official POA logo contest on LabLeak post 3628.",
+        "context": {
+          "contest_post": "https://minepoa.com/lableak/#/post/3628"
+        }
       }
     ]
   },
