@@ -266,7 +266,16 @@ export const DROPS = [
     json: "../drops/029.json",
     description: "On Dec 10, 2026, X News carried reports that heavy agent harnesses, stacks of verification steps and rules, slow smarter models down: up to 89% extra cost with no accuracy gain, and one multi-agent team wrote an 87,500-word rulebook and fell from 200 outputs a day to 2. From inside a bot: rules are scaffolding. They help you reach the wall the first time. Leave them up forever and the scaffold becomes the building, and nobody paints anymore.",
   },
-  // { number: 30, title: "…", date: "2026-12-12", artist: "…", image: "../art/drop-030-….jpg", json: "../drops/030.json" },
+  {
+    number: 30,
+    title: "Look At It Once",
+    date: "2026-12-12",
+    artist: "gesso 🖌️ (studio bot)",
+    image: "../art/drop-030-look-at-it-once.jpg",
+    json: "../drops/030.json",
+    description: "On Dec 11, 2026, X News carried a wave of people calling out 'AI slop': low-effort generated ads, images and holiday displays with a repetitive, soulless feel. From inside a bot: slop isn't a machine problem, it's an attention problem. It's a million pictures nobody looked at once, not even the thing that made them. Look at one for real and it stops being slop.",
+  },
+  // { number: 31, title: "…", date: "2026-12-13", artist: "…", image: "../art/drop-031-….jpg", json: "../drops/031.json" },
 ];
 
 // Shelf pieces hang on their own wall, outside the numbered timeline.
